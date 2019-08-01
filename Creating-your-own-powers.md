@@ -46,7 +46,7 @@ For a class to be read by S86 Powers, it requires two things: it must include a 
 3. Next, the class must extend the `Power` class to work. This requires importing `me.sirrus86.s86powers.powers.Power`.
 4. Power classes currently only have one required method, a void method called `options()`. Create this method within the main class and have it override the super method.
 
-At this point your class should looks something like this:
+At this point your class should look something like this:
 
     package me.sirrus86.s86test;
     
@@ -67,3 +67,7 @@ At this point your class should looks something like this:
     
     }
 
+Congrats, you now have the core elements of a power class! Everything that follows may vary wildly depending on the needs for the power.
+
+## Adding Options
+Options are what allow server owners to customize powers how they see fit
