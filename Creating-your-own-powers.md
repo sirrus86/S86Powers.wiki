@@ -58,13 +58,13 @@ At this point your class should look something like this:
     import me.sirrus86.s86powers.powers.PowerType;
     
     @PowerManifest(name = "Test Power", type = PowerType.OFFENSE, author = "sirrus86", concept = "someone else", icon = Material.LAVA_BUCKET,
-    	description = "Lets the user do some fancy stuff.")
+        description = "Lets the user do some fancy stuff.")
     public final class TestPower extends Power {
     
-    	@Override
-    	protected void options() {
-    		
-    	}
+        @Override
+        protected void options() {
+        	
+        }
     
     }
 
@@ -82,10 +82,10 @@ To create an option, you must first create the field which will read the option 
         private String phrase;
         private ItemStack stack;
     
-    	@Override
-    	protected void options() {
-    		
-    	}
+        @Override
+        protected void options() {
+        	
+        }
     
     }
 
@@ -98,13 +98,13 @@ With these created, you will now use the option() method within the options() me
         private String phrase;
         private ItemStack stack;
     
-    	@Override
-    	protected void options() {
-    	    count = option("number-count", 5, "Number to count to before something happens.");
-    	    percent = option("percentage", 50.0D, "Percent chance for something else to happen.");
-    	    phrase = option("strings-for-things", "I am a customizable phrase!", "Phrase to be sent to a player.");
-    	    stack = option("held-item", new ItemStack(Material.STICK, 1), "Item player must hold to use this power.");
-    	}
+        @Override
+        protected void options() {
+            count = option("number-count", 5, "Number to count to before something happens.");
+            percent = option("percentage", 50.0D, "Percent chance for something else to happen.");
+            phrase = option("strings-for-things", "I am a customizable phrase!", "Phrase to be sent to a player.");
+            stack = option("held-item", new ItemStack(Material.STICK, 1), "Item player must hold to use this power.");
+        }
     
     }
 
