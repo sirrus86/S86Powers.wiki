@@ -100,10 +100,10 @@ With these created, you will now use the option() method within the options() me
     
     	@Override
     	protected void options() {
-    		count = option("number-count", 5, "Number to count to before something happens.");
-    		percent = option("percentage", 50.0D, "Percent chance for something else to happen.");
-    		phrase = option("strings-for-things", "I am a customizable phrase!", "Phrase to be sent to a player.");
-    		stack = option("held-item", new ItemStack(Material.STICK, 1), "Item player must hold to use this power.");
+    	    count = option("number-count", 5, "Number to count to before something happens.");
+    	    percent = option("percentage", 50.0D, "Percent chance for something else to happen.");
+    	    phrase = option("strings-for-things", "I am a customizable phrase!", "Phrase to be sent to a player.");
+    	    stack = option("held-item", new ItemStack(Material.STICK, 1), "Item player must hold to use this power.");
     	}
     
     }
