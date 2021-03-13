@@ -72,35 +72,25 @@ Release date: May 20, 2012
 * Acrobat - Jump height can be changed by right-clicking with a feather in your hand. Cycles from 1 - 4, then repeats.
 
 ## v1.3
-Release date: May 23, 2012
+Release date: May 26, 2012
 
-Powers were balanced based on player feedback on the server.
+Powers started being balanced based on player feedback on the server.
+
+### New powers
+* El'druin - When wielding a gold sword, fires a beam of light in the direction user is facing, damaging anything in its path and instantly killing undead mobs (skeletons, zombies, and pig zombies). Beams will go as far as ten blocks away or until they hit a wall. Non-solid items such as torches are broken off but can be collected again as drops. Beams can only be shot in eight different directions, and can't ascend or descend. Requires that the gold sword has durability, uses up durability when used.
 
 ### Changed powers
+* Endervention - Reduce range of endermen drawn to my aide from 100 blocks to 25 blocks.
 * Fyre Arrow - Arrows shot by the user will not include the flaming or incendiary effect if the user was in water, rained upon, or hit by a snowball within the last ten seconds.
-* Fyre Aura - Standing in lava causes durability damage to all items in inventory except diamond armor/tools. Items will not break from this effect alone, but can break if used (or if hit while wearing armor with 0 durability).
+* Fyre Aura - Standing in lava causes durability damage to all items in inventory except diamond armor/tools. Items will not break from this effect alone, but can break if used (or if hit while wearing armor with 0 durability). Hunger will only drop as low as 5 "nuggets" from rain. Likewise, hunger will regenerate no higher than 5 "nuggets" when on fire. This prevents the power from both reducing health from zero hunger, and regenerating health from full hunger.
 * Holy Aura - Aura will only be active while the user is holding a torch. While active, players under the effect are immune to direct damage from other players.
 * Phasewalk - Fixed an issue where while phased if health regenerated the player would be damaged to regulate the health. This was because the player's health was reset every 0.25 seconds. Fixed so that all health regain effects are now cancelled instead. Can no longer interact with doors, levers, etc. while phased. Also added a timer to the "still in cooldown" message.
 * Pig Power - Being hit while in the presence of pigs no longer summons a pig zombie.
 
-## v1.4
-Release date: May 31, 2012
-
-Many of the below changes were released in various builds which were undocumented.
-
-### New powers
-* Creeper Blood - Immune to damage caused by explosions. Creepers will ignore you unless provoked. Right-clicking creepers while bare-handed charges them like lightning would.
-* El'druin - When wielding a gold sword, fires a beam of light in the direction user is facing, damaging anything in its path and instantly killing undead mobs (skeletons, zombies, and pig zombies). Beams will go as far as ten blocks away or until they hit a wall. Non-solid items such as torches are broken off but can be collected again as drops. Beams can only be shot in eight different directions, and can't ascend or descend. Requires that the gold sword has durability, uses up durability when used.
-* Volatility - Attacking while holding gunpowder consumes the gunpowder, creating an explosion. When used against an entity (player, mob, etc) the explosion deals 25% damage and affects only nearby entities (no structural damage). When used against a block the explosion deals structural damage but doesn't harm nearby entities.
-
-### Changed powers
-* Endervention - Reduce range of endermen drawn to my aide from 100 blocks to 25 blocks.
-* Fyre Aura - Hunger will only drop as low as 5 "nuggets" from rain. Likewise, hunger will regenerate no higher than 5 "nuggets" when on fire. This prevents the power from both reducing health from zero hunger, and regenerating health from full hunger.
-
 ## v2.0
 Release date: June 3, 2012
 
-Introduced the concept of superpowers. Superpowers were essentially stronger powers which could only be used by players at level 30+.
+Introduced the concept of superpowers. Superpowers were essentially stronger effects of powers which could only be used by players at level 30+.
 
 Also introduced the passive/offense/defense structure used in later versions.
 
@@ -121,3 +111,131 @@ Also introduced the passive/offense/defense structure used in later versions.
 * Gunblade - Fire charge effect changed from desperation attack to Superpower. Multiple fire charges can now be fired at a time. If a fire charge hits nothing after 15 seconds, it automatically despawns. The fire charge occasionally explodes immediately after being fired, but this does minimal damage to the player.
 * Phasewalk - Superpower: Health and hunger will now regenerate while phased, rather than remain static.
 * Pyro Blade - Superpower: Strikes create a line of fire in front of the user, igniting all entities in its path. Depending on the sword, the line of fire can be between 5 and 25 blocks in length. The fire exists but an instant, preventing structural damage but still igniting enemies.
+
+## v2.0.1
+Release date: June 5, 2012
+
+Hotfix to correct one of the powers causing players to get kicked.
+
+### Changed powers
+* Decoy - Added code to allow creating decoys when no item is in the first hotbar slot.
+* Ender Blade - Should now correctly trigger teleporting when attacked by a projectile.
+* Pig Fever - Disabled for the time being. Activating this caused everyone on the server to be kicked repeatedly until a /reload was done. Since testing this requires other people, this power may take awhile to get working.
+
+## v2.1
+Release date: June 6, 2012
+
+Introduced the first neutralizing power, also the first utility power.
+
+### New powers
+* Creeper Blood - Immune to explosions. Creepers will never pursue the user, even if provoked. Right-clicking a creeper while bare-handed will charge or discharge them.
+* Neutralizer - While holding an egg, if you left-click, you'll get confirmation and have ten seconds to throw it. When thrown within these ten seconds, everyone within 75 blocks of the impact have all of their powers neutralized for 60 seconds.
+* Volatility - While holding gunpowder, punching blocks creates an explosion that consume the gunpowder. This explosion does no damage to nearby entities. Can also right-click entities to "detonate" them while holding gunpowder, which causes no structural damage. Right-clicking a charged creeper creates a larger explosion.
+
+### Changed powers
+* Acrobat - Superpower: Gains immunity to fire.
+* Dark Regen - Rate of health regeneration now fluctuates depending on light level.
+* Fyre Arrow - Only one incendiary arrow effect may be present at a time.
+* Phasewalk - Cooldown increased to 45 seconds. Now automatically gains sprinting effect while phased. Superpower: Regeneration effect removed. While phased, using Lapis to manually unphase creates an explosion at the user's location. Sprinting no longer necessary to pass walls, but still must move forward into them.
+* Pyro Blade - Fire beams are now ACTUAL lines of fire, rather than a brief line of fire that ignites nearby entities. Flames caused by Pyro Blade will not spread, nor damage any blocks.
+* Snow Miser - Slightly modified code so frozen players don't get the jittering screen effect.
+* Thunder Bow - Using packets to create lightning effect only creates thunder with no physical effect. Slightly modified code so that lightning effect is simulated rather than directly called.
+
+## v2.2
+Release date: June 9, 2012
+
+Started first stages of making generic and reusable code, which optimized performance slightly and reduced file size.
+
+Powers were now only usable in survival mode.
+
+### Changed powers
+* Adaptability - Heavily optimized code. Contact and physical defenses are now combined instead of being seperate.
+* Dark Regen - Health can not regenerate via any method (food, potions, etc) while standing in light levels greater than 12.
+* Decoy - Fixed issue where creating decoys with no item in your hotbar's first slot caused an error. Can now use on any living entity, including players and ghasts. Should persist even if players log out or move too far away. Decoys should only drop exp when killed.
+* Ender Blade - Blocking while in light levels greater than 12 cause hunger to slowly degenerate, eventually leading to damage via starvation. Superpower: A maximum of 3 endermen can be summoned using this power (still one at a time). Endermen summoned this way will live as long as 60 seconds until dying off automatically.
+* Endervention - Rebuilt. Pearls that hit a living entity cause the user to teleport behind them rather than summon an enderman. Superpower: Prior to teleporting, an enderman is summoned at the user's location, and will automatically attack the target. A maximum of 3 endermen can be summoned using this power. Endermen summoned this way will live as long as 60 seconds until dying off automatically.
+* Gunblade - Rebuilt. Under level 30, it mostly behaves as it previously did. Cooldown added to prevent rapid-fire caused by targeting a block while firing. Only three arrows can be airborne at a time. Superpower: Once the user hits level 30, they can right-click while wielding a sword to change the Gunblade's ammo type. Aside from the standard arrow, options are: Flaming arrows, which ignite targets, requires blaze powder; Explosive arrows, which detonate on impact, requires gunpowder; and molotov arrows, which cause a small explosion on impact and ignite enemies nearby, requires fire charge. Using a given arrow type consumes the arrow and the secondary ingredient; if the secondary ingredient isn't in your inventory it automatically switches back to standard arrows. Explosive and molotov arrows will not harm the Gunblade's owner, and only do a third of their standard damage. None of these arrow types ignite or damage structures.
+* Phasewalk - Explosion when manually unphasing causes a third of the damage it previously did.
+* Pig Fever - Power is once again assumed to be functioning. Raw porkchops change you into a pig for 30 seconds, cooked porkchops change you into a pig for 2 minutes. Henceforth user is unable to consume porkchops, attempting to do so simply triggers or disables the transformation, which in turn cancels the consumption. While transformed, user cannot attack anyone, place or destroy blocks, and enemies will ignore them.
+* Volatility - Explosions that affect entities now do a quarter of the damage they previously did.
+
+## v2.3
+Release date: June 11, 2012
+
+### New powers
+* Polar Blade - Placing snowballs or snow blocks around a gold sword on a crafting table creates a Polar Blade. Snowballs give it Sharpness +2, snow blocks give it Sharpness +5. This crafting recipe is unique to the user. Superpower: When attacking enemies with a Polar Blade, their movement speed will be decreased for 3 seconds. Additional strikes reapply the slow effect.
+
+### Changed powers
+* Adaptability - Optimized code again.
+* Aquaphile - While in water, while blocking with a sword, you're propelled through water at increased speed in the direction you're facing. Created a simple acceleration effect when propelling underwater. It starts off slower than normal movement but quickly ramps up.
+* Brawler - Increased barehanded damage from 3x/6x to 4x/8x.
+* El'druin - Entities can now only be hit once per beam.
+* Ender Blade / Endervention - Combined into Ender Soul. Instead of the maximum of 6 endermen being summoned (3 from each ability), only 3 can be summoned total from either ability. All other noted effects are unchanged.
+* Gunblade - Superpower: Explosive damage caused by explosive and molotov arrows reduced from 33% of normal to 25% of normal.
+* Neutralizer - Made it so players are notified when their power has been neutralized, as well as when they return.
+* Phasewalk - Manually unphasing while below level 30 causes 1 heart of damage to all nearby entities. This effect is replaced by the explosion effect once user hits level 30. Superpower: Manually unphasing now deals even less damage to nearby non-player entities.
+* Pig Fever - Added code so only people within 100 blocks of the user who haven't already received the transformation packet will get it. Added check to ensure a given player has received the pig transformation packet before being able to receive the reversion packet.
+* Snow Miser - Players frozen by this power should only experience jittering if they attempt to move while affected, and jittering should be minimal.
+
+## v2.4
+Release date: June 13, 2012
+
+The first commands were added to the plugin, as well as the first step towards assigning powers to users. This was also the first version to make use of config files, though this one only kept track of server administrators.
+
+### New commands
+* `/powers list` - Gives you a list of all players in the database who have powers. The other two commands require you to know what player to look up, so this list will help you know what your options are. This command can also be used from the console.
+* `/powers info <player>` - Gives you info on a player's powers. If <player> is left blank, it will tell you your own powers, if you have any. This command can also be used from the console, but only if <player> is specified.
+* `/powers use <player>` - Swaps out your powers for the powers of the specified player. Used initially to allow the author to test the powers of others in a live environment.
+
+## v2.5
+Release date: June 15, 2012
+
+First instance where two players wanted very similar powers. At the time I made this work by coding the powers separately.
+
+### New powers
+* Cookie Stars - Left-clicking while holding a cookie allows you to throw it like a ninja star, cutting through enemies, damaging everything in its path until it comes to a stop... at which point you can pick it up and throw it again. Or eat it, whatever.
+* Shock Bow - You're immune to lightning. Shots with a bow will cause lightning to strike whatever they hit. Superpower: Lightning continuously strikes your fired arrows, causing a line of lightning bolts following each shot.
+* Sugar High - While holding sugar, running speed increases incrementally and the sugar is slowly consumed. Speed is maintained so long as sugar is the item you're holding; if you run out of sugar or change to another item, your speed will decline and you will eventually crash from sugar withdrawal, which slows you for ten seconds. Withdrawal can be avoided by using sugar again before you crash.
+* Zombify - If you have rotten flesh in your inventory, non-undead enemies killed by you will often rise after death as zombies and skeletons. These undead will defend you against attackers. Summoned undead last for 60 seconds before crumbling. Summoning consumes and requires rotten flesh. Superpower: Killed enemies have a small chance to rise as pig zombies as well.
+
+## v2.6
+Release date: June 19, 2012
+
+### New powers
+* Aero Blade - Attacks with a sword create a gust of wind that propels forward, knocking back any entity it comes into contact with. Knockback is great enough to blow enemies off cliffs, into lava, etc. While the attack disperses when coming in contact with a wall, it will reassemble and continue on the other side. Superpower: Gust velocity and knockback velocity increase.
+* Evasion - When dropping below three hearts of health, can potentially gain a speed effect. Effect occurs if you avoid further damage for a few seconds. The longer you avoid damage, the greater your speed effect becomes. Damage and healing cancel the effect.
+* Feather Fall - Any time you fall any distance great enough to harm you, your descent is slowed down, allowing you to land safely.
+* Godspeed - Left-clicking while holding a glowstone block breaks it, giving you increased speed and making you flashy. Effect lasts until glowstone block is used again.
+* Soul Shatter - Left-clicking with an ender pearl shatters it, temporarily draining most nearby light sources, shrouding the area in darkness. Enemies in the area become afflicted, their health slowly draining until they either move to a well-lit area or they die. Light-draining effect lasts 15 seconds, power has a 15-second cooldown.
+
+### Changed powers
+* Aquaphile - While holding a gold sword in water, you transform into a squid. While in squid form, other players may right-click you to begin riding you, allowing them to follow you while you propel yourself through the water. The infinite air effect of your power is shared with your "passenger". Squid form ends when you change your held item or leave the water.
+* Decoy - Reverted power to being effective only on non-player living entities.
+* Fyre Arrow - Incendiary arrows given an extra flaming effect while airborne.
+* Ocelot Unit - Removed.
+* Phasewalk - Changed code that prevented the last item in a stack from being used up.
+* Pig Fever - Added code so people who have seen you change into a pig and back can see you change into a pig again. Changed code that prevented the last item in a stack from being used up.
+* Sanctify - Removed.
+* Shock Bow - Shock effect will now check to see if the chunk the arrow occupies has been loaded first.
+
+## v2.7
+Release date: June 24, 2012
+
+### New powers
+* Acid Blood - Melee attacks against you poison your attacker. Poison's intensity increases as you level up, reaching maximum potency at level 30. Also, poison recovers health rather than causing damage.
+* Bone Blade - When swinging an iron sword, if you have any bones in your inventory, they'll be launched. Bones deal 1.5 hearts of damage to enemies and shatter on impact. They also alert nearby wolves to come attack your target. Bones shot at wild wolves will tame them.
+* Reflection - Blocking allows you to reflect projectiles back at their shooters, usually damaging them. Does not work against Ghast fireballs, must be one or more blocks away to use successfully.
+* Rocket Boots - Right-clicking while holding gunpowder triggers an explosion, propelling you in the direction you're looking. Velocity increases as you level up, reaching maximum velocity at level 30. Can be used consecutively. Will suffer no fall damage when landing after using power. Explosion does no damage and is purely cosmetic.
+
+### Changed powers
+* Aero Blade - Cosmetic change. Feathers will now be a little more spread out when this ability is used. Now deals 0.5 hearts of damage to anything hit by the gust.
+* Evasion - Recoded so speed effect isn't refreshed four times per second.
+* Feather Fall - You now fall at a quarter normal speed as opposed to half. Holding sneak while falling temporarily cancels the effect, allowing you to fall at normal speed. Hitting the ground at normal speed will still damage you, but will also create a shockwave that will launch all nearby entities away from you.
+* Neutralizer - Updated to effects and messages will only happen to players who have powers, and not just all players. Also reduced area of effect from 50 to 25 meters.
+* Phasewalk - Changed mechanics. When phasing, lapis is no longer consumed. When normal phasing duration ends, instead of being forcibly unphased, the ability "destabilizes", resulting in one lapis being shattered per second. You'll remain invisible but other players will see the shatter effect. Using lapis again unphases you as it did previously, but no damage or explosion will take place if the ability is already unstable. You're also forcibly unphased if the ability destabilizes and you have no lapis on your inventory.
+* Soul Shatter - Superpower: Afflicted enemies are also blinded and slowed while remaining in the dark.
+
+## v2.8
+Release date:
+
+### Changed powers:
