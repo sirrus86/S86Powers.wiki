@@ -163,6 +163,7 @@ Powers were now only usable in survival mode.
 Release date: June 11, 2012
 
 ### New powers
+* Ender Soul - Combines effects of Ender Blade and Endervention. Instead of the maximum of 6 endermen being summoned (3 from each ability), only 3 can be summoned total from either ability. All other noted effects are unchanged.
 * Polar Blade - Placing snowballs or snow blocks around a gold sword on a crafting table creates a Polar Blade. Snowballs give it Sharpness +2, snow blocks give it Sharpness +5. This crafting recipe is unique to the user. Superpower: When attacking enemies with a Polar Blade, their movement speed will be decreased for 3 seconds. Additional strikes reapply the slow effect.
 
 ### Changed powers
@@ -170,7 +171,8 @@ Release date: June 11, 2012
 * Aquaphile - While in water, while blocking with a sword, you're propelled through water at increased speed in the direction you're facing. Created a simple acceleration effect when propelling underwater. It starts off slower than normal movement but quickly ramps up.
 * Brawler - Increased barehanded damage from 3x/6x to 4x/8x.
 * El'druin - Entities can now only be hit once per beam.
-* Ender Blade / Endervention - Combined into Ender Soul. Instead of the maximum of 6 endermen being summoned (3 from each ability), only 3 can be summoned total from either ability. All other noted effects are unchanged.
+* Ender Blade - Removed in favor of Ender Soul.
+* Endervention - Removed in favor of Ender Soul.
 * Gunblade - Superpower: Explosive damage caused by explosive and molotov arrows reduced from 33% of normal to 25% of normal.
 * Neutralizer - Made it so players are notified when their power has been neutralized, as well as when they return.
 * Phasewalk - Manually unphasing while below level 30 causes 1 heart of damage to all nearby entities. This effect is replaced by the explosion effect once user hits level 30. Superpower: Manually unphasing now deals even less damage to nearby non-player entities.
@@ -236,6 +238,88 @@ Release date: June 24, 2012
 * Soul Shatter - Superpower: Afflicted enemies are also blinded and slowed while remaining in the dark.
 
 ## v2.8
-Release date:
+Release date: June 28, 2012
 
-### Changed powers:
+### New powers
+* Bloodbend - Right-clicking an entity while barehanded freezes it in place. Their blood is forcibly pulled from their body and fed to you, damaging them while healing you (first restoring hunger, then health if hunger is full). Your bending ability is strong enough to momentarily levitate your victim. Can only be used on a given entity once every thirty seconds. Superpower: When successfully bloodbending one entity, all nearby entities will also be affected, thereby allowing you to absorb from all of them simultaneously. Same cooldown applies to all entities affected.
+* Geomancer - While holding any one of several blocks, left-clicking will make you throw that block, causing damage and/or a unique effect to any enemies you hit. 32 different block types can be thrown, most usually dealing moderate damage or a negative potion effect. Some that stand out are: lapis block - if thrown at a player, will disable their powers for 15 seconds; pumpkin - if thrown at a player, will replace their helmet with a pumpkin; TNT - will explode on impact; and wool - spawns a sheep of the same color.
+* Gut Check - Punching enemies while barehanded slows them for a second. Entities can only be gut-checked once every five seconds.
+* Incognito - Blocking with a sword will make you blend into the environment by basically placing blocks over you. Blocks used are determined by the biome you're in, so may not work so well in player-built areas. You also auto-sneak during this time so your nameplate is hidden, but you're frozen in place. Unblocking ends the effect and removes the blocks. You're immune to suffocation damage but there's no way to see through the blocks unfortunately.
+* Master Sword - Attacks with a sword can also fire a ghast fireball. Requires and consumes a fire charge for each shot. Fireballs do no structural damage.
+* Neutralizer Beacon - By placing a lapis block, a lever on the side, and a redstone torch on top, a beacon is assembled. While on, smoke will rise from the block, indicating it is active. Players with powers who walk within 50 blocks of a beacon will have their powers disabled. You can flip the lever to turn off the beacon, reenabling powers.
+* Power Theft - While barehanded, right-clicking another player who has powers allows you to essentially steal their powers; you'll begin using theirs while their powers become disabled. Lasts for 60 seconds.
+* Wolf Pack - Right-clicking with a bone will summon up to 3 wolves to your aide. Maximum of three wolves can be summoned this way, each wolf summoned consumes a bone.
+
+### Changed powers
+* Aquaphile - Changing into a squid should no longer make everyone nearby get "End of Stream" errors.
+* Bone Blade - Made bones more accurate.
+* Cookie Star - Made cookies more accurate.
+* Evasion - Recoded to work as previously intended.
+* Neutralizer - Renamed "Neutralizer Grenade".
+* Soul Shatter - Added effect when lights are extinguished. If a player is afflicted, effect will now remove itself if they disconnect.
+* Vampric Strike - Removed in favor of Bloodbend.
+* Vamprisim - Redone. Speed effect is no longer constant, but will kick in (along with a jump boost) when sprinting. When in direct sunlight you'll begin smoking, and your hunger will begin depleting. When at zero hunger, you ignite as you did before. Now immune to fall damage.
+
+## v2.9
+Release date: July 2, 2012
+
+### New powers
+* Blast Blade - Attacks with a sword will also create an explosion, further damaging all nearby enemies without harming you. Does no structural damage.
+* Diversion - When attacked, a copy of you is created at your feet to attack your opponent, while you vanish. Has a ten second cooldown and duration. If the copy is killed you'll be exposed.
+* Haste - You're able to perform hand-related tasks (mining, digging, attacking, etc) much faster than before.
+* Mortar - Left-clicking with obsidian causes you to shoot off three semi-homing fireballs which will attempt to home in on three random nearby targets.
+* Nether Cloak - Sneaking while having blaze powder in your inventory consumes it, making you invisible so long as you keep sneaking.
+* Pulse - Left-clicking with a redstone torch causes all nearby entities to be pushed back. Mobs and players aren't pushed back as much, but projectile and TNT and flung back farther. Has a five second cooldown.
+* Summon Blaze - Right-clicking with a blaze rod consumes it, summoning a blaze at your location. Summoned blazes will ignore you, and will also defend you.
+
+### Changed powers
+* Bone Blade - Removed.
+* Geomancer - Can now be toggled on and off by left-clicking with a redstone torch.
+* Incognito - Disabled.
+* Neutralizer Grenade - Should no longer, erm, "hatch" when thrown.
+* Power Theft - Changed method used to determine if you're using someone else's power or not.
+* Zombify - Summoned skeletons and zombies will now defend you if you're attacked.
+
+## v3.0
+Release date: July 13, 2012
+
+Essentially a test version before releasing the plugin to outside of our server.
+
+Powers are no longer directly coded to players. The plugin now uses a config file as a player database, keeping track of which players use which powers. This allows new players to try out pre-existing powers immediately, without waiting for an update. New power requests or adjustments will still require an update.
+
+All powers have been recoded specifically to anticipate simultaneous users. Two players using the same ability will no longer cause one to interfere with the other.
+
+First version to adopt a color code for each power type.
+
+### New commands
+* `/powers info <player|power> [name]` - This replaces `/powers info [player]`, leaving the old ability to look up player info, while adding the ability to also lookup the powers themselves. Looking up a power will give you its full name, its type, its description, and a list of players who currently have it assigned to them. Currently power names must be referenced without spaces (ex. "DarkRegen"), but I intend to make it so the plugin auto-corrects when spaces are included (ex. turns "Dark Regen" into "DarkRegen").
+* `/powers list <players|powers>` - Replaces `/powers list`, allowing you to specify a list of players or powers. Powers in the list are colored according to their type (yellow = passive, red = offense, blue = defense).
+* `/powers set [player] [power]` - This allows an admin/op to set a player's power. The player's name must be exact; if the player name doesn't already exist in the database a new player by that name is added. The power name must also be complete. It will automatically assign the power as the player's passive, offensive or defensive power depending on the power's type. If a power of the same type is already set for the player, it's automatically replaced.
+* `/powers unset [player] [power type]` - Allows an admin/op to clear a player's power type. For example if a player has a passive power that they don't like, and don't want to replace it with another passive power, this will remove the passive power without replacing it. This time the player name does not need to be exact; if the player's name doesn't exist in the database, no changes are made. The power type must be "passive", "offense", or "defense".
+* `/powers remove [player]` - Allows an admin/op to remove a player from the database. Does the same thing as unsetting all of a player's powers, except it also removes them from the database (for example, they'll no longer show up in /powers info players).
+* `/powers reload` - Allows an admin/op to reload the config file. This should only be needed when changes are made directly to the config file (such as by the server owner) and you wish to make the changes take effect.
+
+### New powers
+* Mob Tamer - While bare-handed, right-clicking any hostile mob will tame it. The tamed mob will never attack you, will follow you around, and will defend you against enemies. Right-clicking the tamed mob while bare-handed will allow you to ride it. By default it will go wherever it pleases, but if you have a fishing pole on you, you can use it to direct the mob to move to wherever the bobber lands. If you attempt to tame a new mob, the old mob will become hostile again.
+
+### Changed powers
+* Decoy - Disabled due to complexity for simultaneous users.
+* Neutralizer Beacon - Are now saved in config when created, activated, deactivated, or destroyed. This means beacons will no longer need to be reactivated following a server restart. All current beacons will still need to be activated once to get them into config.
+* Neutralizer Grenade - Now has a smaller range and shorter duration.
+* Pig Fever - Disabled due to complexity for simultaneous users.
+
+## v3.0.1
+Private release date: July 14, 2012
+Public release date: July 20, 2012
+
+First version to be publicly released on dev.bukkit.org and on Bukkit's forums.
+
+### Changed powers
+* Bulwark - Will now only drain hunger if the player is in survival and blocking instead of constantly draining.
+* Geomancer - Any blocks that hit an enemy now cause a damage animation regardless of the effect. Also, kills should now be attributed to the player, allowing item and XP drops.
+* Mob Tamer - Tamed mobs should now ignore other players unless provoked.
+* Summon Blaze - Summoned blazes no longer despawn. Summoned blazes will now follow their owner if they have no target. Summoned blazes should now ignore other players unless provoked. Fires started by summoned blazes are now tracked to prevent firespread or block destruction.
+
+## v3.0.2
+Release date: July 22, 2012
+
