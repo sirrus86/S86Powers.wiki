@@ -310,6 +310,7 @@ First version to adopt a color code for each power type.
 
 ## v3.0.1
 Private release date: July 14, 2012
+
 Public release date: July 20, 2012
 
 First version to be publicly released on dev.bukkit.org and on Bukkit's forums.
