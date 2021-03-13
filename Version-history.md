@@ -84,8 +84,40 @@ Powers were balanced based on player feedback on the server.
 * Pig Power - Being hit while in the presence of pigs no longer summons a pig zombie.
 
 ## v1.4
-Release date: 
+Release date: May 31, 2012
+
+Many of the below changes were released in various builds which were undocumented.
+
+### New powers
+* Creeper Blood - Immune to damage caused by explosions. Creepers will ignore you unless provoked. Right-clicking creepers while bare-handed charges them like lightning would.
+* El'druin - When wielding a gold sword, fires a beam of light in the direction user is facing, damaging anything in its path and instantly killing undead mobs (skeletons, zombies, and pig zombies). Beams will go as far as ten blocks away or until they hit a wall. Non-solid items such as torches are broken off but can be collected again as drops. Beams can only be shot in eight different directions, and can't ascend or descend. Requires that the gold sword has durability, uses up durability when used.
+* Volatility - Attacking while holding gunpowder consumes the gunpowder, creating an explosion. When used against an entity (player, mob, etc) the explosion deals 25% damage and affects only nearby entities (no structural damage). When used against a block the explosion deals structural damage but doesn't harm nearby entities.
 
 ### Changed powers
-* Endervention - Reduce range of endermen drawn to my aide from 100 blocks to 50 blocks.
+* Endervention - Reduce range of endermen drawn to my aide from 100 blocks to 25 blocks.
 * Fyre Aura - Hunger will only drop as low as 5 "nuggets" from rain. Likewise, hunger will regenerate no higher than 5 "nuggets" when on fire. This prevents the power from both reducing health from zero hunger, and regenerating health from full hunger.
+
+## v2.0
+Release date: June 3, 2012
+
+Introduced the concept of superpowers. Superpowers were essentially stronger powers which could only be used by players at level 30+.
+
+Also introduced the passive/offense/defense structure used in later versions.
+
+### New powers
+* Adaptability - Taking damage from a given source increases your defense to that source. If you take damage from a different source, you'll lose your defense to the previous one, then gain for the new one. Sources you have no defense to will cause double damage however. For example: The first time you get hurt by fire, you'll take double damage, but will begin defending against fire. If your next damage cause is poison, you'll drop your fire defense and gain poison defense. Damage types: Cacti, explosions, fire, lightning, physical attacks, poison, potions (potion of harming, etc), projectiles. User is unable to equip armor. Superpower: Consecutive exposures to the same damage type will further increase your defense to it, allowing you to eventually become immune to it until you take damage from a different source.
+* Brawler - Damage done while barehanded is tripled. Superpower: Damage done while barehanded is multiplied by six.
+* Ender Blade - If attacked by an entity while blocking, the user will teleport directly behind the attacker. Superpower: Just prior to teleporting, an enderman will spawn in the user's place and begin attacking the enemy.
+* Jackpot - Mining ore has a small chance to drop a diamond. Percent to drop: Coal: 1%. Iron: 2%. Redstone: 5%. Lapis: 10%. Gold: 15%.
+* Ocelot Unit - Left-clicking while holding cooked fish summons up to three tamed ocelots near the user. For each ocelot active, the user gains a resistance effect. Ocelots summoned with this skill are always on fire, and immune to fire and lava damage. Each ocelot summoned requires a cooked fish. Cats who wander into water will also take damage, and during this time will be unable to ignite themselves or anything near them. Superpower: Summoned ocelots will ignite nearby monsters and the user.
+* Pig Fever - Eating raw or cooked porkchop transforms the user into a pig.
+
+### Changed powers
+* Acrobat - No longer takes ANY fall damage.
+* El'druin - Implemented a new algorithm that increases the accuracy of beams, removing the 8-direction restriction, allowing shots to be fired in any direction. Increased range from 10 to 12. Superpower: The range of the beams increase from 12 to 25, and damage increases by 50%.
+* Endervention - Endermen summoned using ender pearls no longer die once their target is killed, but will still die if another enderman is summoned. Superpower: Ender pearls used on enemies summon 3 endermen instead of 1.
+* Fyre Arrow - Incendiary effect changed from desperation attack to Superpower.
+* Fyre Aura - Increased damage taken by water.
+* Gunblade - Fire charge effect changed from desperation attack to Superpower. Multiple fire charges can now be fired at a time. If a fire charge hits nothing after 15 seconds, it automatically despawns. The fire charge occasionally explodes immediately after being fired, but this does minimal damage to the player.
+* Phasewalk - Superpower: Health and hunger will now regenerate while phased, rather than remain static.
+* Pyro Blade - Superpower: Strikes create a line of fire in front of the user, igniting all entities in its path. Depending on the sword, the line of fire can be between 5 and 25 blocks in length. The fire exists but an instant, preventing structural damage but still igniting enemies.
