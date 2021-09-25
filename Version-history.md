@@ -280,7 +280,7 @@ Release date: July 2, 2012
 * Power Theft - Changed method used to determine if you're using someone else's power or not.
 * Zombify - Summoned skeletons and zombies will now defend you if you're attacked.
 
-## v3.0
+## v3.0.0
 Release date: July 13, 2012
 
 Essentially a test version before releasing the plugin to outside of our server.
@@ -324,3 +324,14 @@ First version to be publicly released on dev.bukkit.org and on Bukkit's forums.
 ## v3.0.2
 Release date: July 22, 2012
 
+Permission node `s86powers.enable` is now true by default.
+
+### New commands
+* `/powers set [player] [power] [type]` - Assign powers as types other than their default type.
+
+## v3.1.0
+Release date: July 23, 2012
+
+Players can now set regions created in WorldGuard as neutralized regions using the command `/powers region [add/remove/list]`. Neutralized regions are saved to the config file.
+
+Added shortcut commands. Players can now use `/p` in place of `/powers`. `info` and `list` can be interchanged with `i` and `l` respectively. `plr` can be used in place of `player(s)`, `pwr` can be used in place of `power(s)`, and several more. All old commands will still function as previously.
