@@ -335,3 +335,70 @@ Release date: July 23, 2012
 Players can now set regions created in WorldGuard as neutralized regions using the command `/powers region [add/remove/list]`. Neutralized regions are saved to the config file.
 
 Added shortcut commands. Players can now use `/p` in place of `/powers`. `info` and `list` can be interchanged with `i` and `l` respectively. `plr` can be used in place of `player(s)`, `pwr` can be used in place of `power(s)`, and several more. All old commands will still function as previously.
+
+## v3.2.0
+Release date: August 4, 2012
+
+Groups may now be created. Groups allow you to assign powers to several players at once, and with the right permissions, players may maintain their own group on their own.
+
+Commands have been overhauled in an attempt to simplify them.
+
+This is the first version to introduce power options, though they were very limited and could only be edited by changing a YML file while the server is offline.
+
+### New powers
+* Pickpocket - Sneaking consumes an ink sac, but makes you invisible. While invisible, monsters will ignore you. Right-clicking any entity while invisible and bare-handed makes you reach into the target's inventory. Taking items from the target's inventory has a chance to alert them.
+
+### Changed powers
+* Aquaphile - Removed rideable squid form due to it causing the power to stop working. May add back in a future update.
+* Dark Regen - No longer attracts endermen when player is damaged. Endermen no longer ignore player.
+* Fire Aura - Increased maximum hunger regen from being on fire.
+* Holy Shield - Now consumes the required item.
+* Mob Tamer - Uses new method for mob navigation.
+* Neutralizer Beacon - Fixed `ConcurrentModificationException` error. Recoded player detection to be more efficient, should stop message and particle spam when beacons are active.
+
+### v3.2.1
+Release date: August 8, 2012
+
+Added permission node `s86powers.use.[power]` which would allow a player to use a power even if not assigned.
+
+### New powers
+* Mob Catcher - Throwing an egg at a monster, animal, villager, or golem will trap them in a monster egg. Monster eggs can be hatched with right-click, or thrown with left-click. Monster eggs thrown at another entity will make them hatch and immediately target (or run away from) the entity. Thrown monster eggs eventually hatch on their own if no entity is hit.
+
+### Changed powers
+* Diversion - Fixed cause of "end of stream" errors.
+* Neutralizer Beacons - Changed player detection method, removed server tick timing. Should fix message and particle spam, even with lag.
+* Soul Shatter - Altered blocks can now be destroyed before the effect ends.
+* Thunder Bow - Now only causes lightning with fully-charged shots.
+* Vampirism - Player can now wear pumpkin as a helmet to prevent burning in sunlight.
+
+### v3.2.2
+Release date: August 12, 2012
+
+If a player has permission `s86powers.groups.[group]` set to true, they can use any powers the specified group has assigned to them.
+
+Config files should now save properly on Unix-based systems.
+
+### New powers
+* Oan Alteration - Right-clicking certain blocks while barehanded allows you to "absorb" the block in exchange for experience. Experience cost is determined by the block material's blast resistance. Left-clicking one block while holding another allows you to turn the clicked block into the block you're holding, the experience cost being the difference in resistances.
+* Tracker - Right-clicking an entity while barehanded places a hidden tracker on them, allowing you to track their position at all times while having a compass in your inventory. Holding the compass speeds up reporting times. Lasts until the target dies or despawns.
+
+## Changed powers
+* Bloodbend - Now uses a more memory-efficient method to keep track of targets. Added cooldown option in pConfig.yml. Can no longer be used on undead targets.
+* Neutralizer Beacon - Now checks if player is in the correct world before getting distance from a given beacon.
+
+## v3.2.3
+
+This version added mcStats integration for anonymous data collection.
+
+### New powers
+* Inhibitor Field - Right-clicking while holding lapis lazuli consumes it, creating an inhibitor field around you. Players within the field other than yourself are unable to use powers. Lasts 30 seconds. Range varies from 5 meters to 15 meters depending on level. [lvl 30+] Range is always 15 meters. Note: This power has not been tested, use at your own risk.
+* Spawn Crafter - Many entities will now rarely drop eggs when you kill them. You can now mine and collect monster spawners. Left-clicking a spawner while holding an egg infuses the spawner, making it spawn entities of the same type as the egg. Spawners mined and placed by you will retain their spawn type. Monsters spawned by your spawners will ignore you, preferring to attack other players.
+* Time Bomb - Right-clicking an entity while holding a clock will discretely attach a time bomb to the entity. After ten seconds the bomb will explode, damaging the target and everything near it. Consumes TNT with each use. The bomb becomes disabled and dislodged if the target submerges in water.
+
+### Changed powers
+* Aero Blade - Recoded to be somewhat more memory-efficient. Despawned feathers should no longer cause lingering effects.
+* Cookie Stars - Recoded to be somewhat more memory-efficient. Thrown cookies should no longer cause continuous damage.
+* Ender Finesse - Pearls are now refunded when thrown, not when they land.
+* Ender Soul - Pearls are now refunded when thrown, not when they land.
+* Jackpot - Can now rarely get diamonds from emerald ore.
+* Tracker - Now properly requires the user to be barehanded to use.
