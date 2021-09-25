@@ -517,3 +517,93 @@ Powers can now also be toggled on and off for players using commands `/powers to
 * Time Bomb - Replaced particles with sound cues for determining a bomb's countdown.
 * Vampirism - Wooden tools deal triple damage to users. New superpower: Right-clicking while holding red dye temporarily transforms the user into a bat that can fly. Users no longer retain increased sprint speed when switching from this power to another. Superpower now properly turns off after its duration.
 * Wolf Pack - Now summons already tamed wolves to the user rather than creating new ones.
+
+## v4.0.1
+Release date: December 29, 2012
+
+Added Elite powers. Elite powers are incredibly strong powers which can decimate armies of enemies. Due to their destructive nature, they have the potential to destroy landscapes. Cannot be assigned directly, require that a player be above a certain level (50 by default) and have a minimum number of required powers (minimum of 2 by default). Can be disabled in the main config file, locked in the power config file, or toggled off like any other power.
+
+### New powers
+* Auto Gun - Left-clicking any surface while holding a dispenser plants an auto gun at that location. Auto guns will fire at any nearby entities it can see. Maximum of 8 can be active at a time.
+* Hellfire - Right-clicking the ground while holding magma cream summons forth a pillar of lava. This pillar will spawn several flaming spiders which will ignite anywhere they step. The spiders will ignore you, are immune to fire and lava, attack everything in sight, and split into three smaller spiders when killed.
+* Locust Swarm - Left-clicking a block while holding rotten flesh causes a silverfish to burst from the block. Other silverfish quickly follow. The silverfish will ravage the land, killing anything in their path except for their owner and each other. They eventually return to their prior form.
+* Stone Shaper - Left-clicking the side or bottom of any block while holding a redstone torch shatters any dirt, stone, cobblestone or gravel in the surrounding area. Left-clicking the top of any block will create a temporary wall in front of you.
+* Stone Strider - Left-clicking while holding redstone dust activates stone striding. This allows you to walk through stone, cobblestone, and stone brick.
+
+## v4.1.0
+Release date: January 9, 2013
+
+Regions no longer require WorldGuard plugin.
+
+This is the first version to use a dedicated PowerUser class, which allows better persistence and lower memory usage.
+
+Powers which use database-related functions will now load them locally rather than directly from config files.
+
+## v4.1.1
+Release date: January 15, 2013
+
+### New powers
+* Identity - Right-clicking an entity while barehanded allows you to assume its form for up to one minute.
+
+### Changed powers
+* Aero Blade - No longer affects the user.
+* Cookie Stars - No longer damages the user.
+* Dark Regen - Users now gain night vision while in dark areas.
+* Geomancer - No longer damages the user.
+* Laser - No longer damages the user.
+* Molotov - Blaze powder is now properly set as the default item.
+
+## v4.1.2
+Release date: January 21, 2013
+
+Setting power options can now be done with the command `/powers power [power] -o [option] [value]`.
+
+Powers can be reloaded using the command `/powers power [power] -r`.
+
+## v4.1.3
+Release date: January 27, 2013
+
+Power descriptions now update to reflect power options which have been set.
+
+### New powers
+* Ender Blade - Combining a diamond sword, an eye of ender, obsidian, and end stone creates an Ender Blade. Ender Blades can cause blindness to enemies they hit, and will harvest souls in the form of ender pearls with each kill.
+* Launch - Right-clicking while holding feather launches you into the air, gliding back down safely. Can be used in mid air. Sneaking causes you to stop gliding, which can result in a fatal fall. 10 second cooldown.
+* Living Flame - Immune to fire, lava, and falling damage. Right-clicking while holding blaze powder ignites you, turning you into a human fireball, propelling you in the direction you are facing. Everything in your path becomes ignited, however you consume blaze powder over time. Effect ends when you run out of blaze powder, enter water, or right-click with blaze powder again.
+* Perception - While barehanded, you're able to deflect some projectiles. Chance to deflect decreases depending on how much armor you're wearing. Right-clicking on an enemy while barehanded makes you focus on them for 5 seconds. If the enemy attacks you during this time you will disarm them, taking their weapon. Focus has a 10 second cooldown.
+
+## v4.1.4
+Release date: February 13, 2013
+
+Players can now supply themselves with a power's required items using the below commands:
+* `/powers supply` - Adds power-related supplies to yourself.
+* `/powers supply [player]` - Adds power-related supplies to `[player]`.
+* `/powers supply [player] [power]` - Adds power-related supplies to `[player]`, but only for `[power]`.
+
+Power options now have descriptions that can be viewed with command `/powers power [power] -o`.
+
+First mention of user stats which would be implemented later.
+
+### New powers
+* Astral Recall - Left-clicking a surface while holding eye of ender creates a recall point. Left-clicking a wall while holding ender pearl creates a portal that will transport you and any other players who enter to your recall point. Portals shatter after 1 minute. 10 minute cooldown.
+* Brew Master - Splash potions you pick up now stack up to 16. Potions you drink now extend the duration of other potion effects on you. Unfortunately, you become intoxicated by positive potion effects. Intoxication duration and intensity vary by amount and duration of positive effects. [SPwr] While intoxicated, all entities within 5 meters are also intoxicated for at least 10 seconds.
+* Celestial Pillars - Left-clicking the top of a block while holding redstone torch consumes it, then creates a circle of glowstone pillars around you. Entities within the circle are trapped inside, while entities outside the pillar cannot enter. Pillars last for 30 seconds. 45 second cooldown. [SPwr] With the first set of pillars active, left-clicking the top of the same block creates a second circle of pillars farther away. You may also now pass beyond your own pillars.
+* Power Ring - Right-clicking while holding emerald activates your power ring, switching modes. Left-clicking while holding emerald will fire energy beams in beam mode, or create an energy pulse in pulse mode, consuming emerald with each use. Beams can travel up to 15 meters in a straight line, while pulses travel 7.5 meters in all directions. Deals 5 damage to anything it hits.
+
+## v4.1.5
+Release date: March 3, 2013
+
+Added debugging commands to allow server owners to try and determine the cause of some errors.
+
+This is also the first version to see an increase in packets simulating changes in favor of actual alterations to the game world.
+
+### New powers
+* Lichborn - You are considered undead. Sunlight will burn you, healing potions will cause damage, and you take 0.5x more damage from holy powers. However, you are immune to food poisoning and hunger, have perpetual night vision, are healed by poison and harm potion effects, and are ignored by other undead monsters.
+* Nightcloak - While in dark areas you will automatically sneak, making you slightly harder to detect.
+* Star Strike - Left-clicking an entity while holding redstone signals a star to fall from the sky at the entity's location. Stars cause 5 damage and can be used from up to 128.0 meters away. Target must be outside and not under cover. 3 second cooldown. [SPwr] Star explosions are larger.
+
+### Changed powers
+* Astral Recall - Blocks that are broken when spawning a portal are now regenerated when the portal disappears.
+* El'druin - Glowstone blocks are now fake block packets instead of real blocks.
+* Ore Detector - Now uses an exponentially more efficient method for rendering block changes. Thanks to Comphenix on the Bukkit forums for helping me make this power better!
+* Power Ring - Emerald blocks are now fake block packets instead of real blocks. A cooldown can now be applied to the power.
+* Vampirism - Users now take 50% more damage from El'druin beams. This increase can be adjusted in the power's options.
