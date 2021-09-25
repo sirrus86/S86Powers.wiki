@@ -7,4 +7,4 @@ Blurb about powers
 
 **Description**: Absorb 100% of incoming poison damage. When struck by a melee attack, attacker becomes poisoned for 5 seconds.
 
-### Changes
+**History**:
