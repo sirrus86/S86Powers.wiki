@@ -607,3 +607,121 @@ This is also the first version to see an increase in packets simulating changes 
 * Ore Detector - Now uses an exponentially more efficient method for rendering block changes. Thanks to Comphenix on the Bukkit forums for helping me make this power better!
 * Power Ring - Emerald blocks are now fake block packets instead of real blocks. A cooldown can now be applied to the power.
 * Vampirism - Users now take 50% more damage from El'druin beams. This increase can be adjusted in the power's options.
+
+## v4.2.0
+Release date: March 16, 2013
+
+Introduced the affinity mechanic. Power affinities are a new mechanic added to S86 Powers to encourage players to use similar powers. Every power has one or more affinities that reflect that power's traits (for example, Fire Aura has the affinities Fire and Protection, as it's a power that protects the user in a way that involves fire). These affinities do primarily two things: they boost the player's power and defense with that affinity (+10% of each by default), and they help determine which elite power they will get when they reach the appropriate level.
+
+Elite powers no longer have pre-determined required powers, and instead are determined by a player's affinity. A player's primary affinity is determined as the affinity the player has the most powers of.
+
+### New powers
+* Shockwave - Right-clicking while holding emerald creates a gravitational void at your location, causing all nearby blocks and entities to become suspended in air. After the effect has spread, all suspended entities are flung back at great velocity. 15 second cooldown.
+
+### Changed powers
+* Celestial Pillars - Pillars now stop entities from passing through rather than bouncing them back.
+
+## v4.2.1
+Release date: March 30, 2013
+
+Updated to work with Minecraft 1.5.1.
+
+## v4.2.2
+Release date: May 2, 2013
+
+Updated to work with Minecraft 1.5.2
+
+### New powers
+
+* Tesla Coil - Left-clicking the top of a block while holding Glowstone creates a Tesla Coil at that location. Tesla Coils will cause lightning to strike enemies within 30.0 meters. Can only be created on blocks with clear line of sight to the sky, and will only target entities who are not under cover. 10 second cooldown.
+
+### Changed powers
+* Oan Alteration - Can now be used on some of the newer blocks.
+
+## v4.3.0
+Release date: May 8, 2013
+
+Chunks of the plugin's code have been overhauled to allow backwards compatibility. This means the newest version of S86 Powers can now be used on an older version of Bukkit. No longer are you required to use an older version of S86 Powers simply because you're using an older version of Bukkit!
+
+Plugin can now automatically update itself.
+
+### Changed powers:
+* Summoner - Messages now show which mob is to be summoned rather than their index number. Can now be used to summon slimes, witches, and optionally ghasts, though these mobs are still summoned as hostile.
+* Vampirism - Transforming into a bat no longer shows an upside-down bat to everyone else; the bat now flies but does not necessarily look in the same direction as the user. This issue will continue to be investigated.
+* Zombify - User is now ignored by undead which they did not summon.
+
+## v4.3.1
+Release date: June 7, 2013
+
+Added automatic error notification to the plugin. This made it so anytime an error occurring in the plugin it would email me.
+
+Players killed by another player's powers now show a custom death message.
+
+All power classes now start disabled, and will automatically enable as players log in with powers assigned or when powers are assigned/removed from players. Long story short, only the powers being used by online players will actually run, while unused powers will stay dormant. The hope is that this significantly increases performance while reducing demand from the server.
+
+### New powers
+* Shatter Blade - Attacks while holding Diamond Sword fling shards of diamond in the direction you strike. Shards will explode on contact, damaging any nearby enemies.
+
+### Changed powers
+* Auto Gun - Turrets will now give up on a target if it moves far enough out of range.
+* Fire Eater - Right-clicking while holding Blaze Powder allows you to consume all fire and lava within 10.0 meters, regenerating health and/or hunger. [SPwr] Consume range is tripled. Also, consuming enough fire and lava will cause you to overheat, making all of your melee attacks ignite enemies.
+* Geomancer - Added Quartz and Redstone blocks as throwable blocks.
+* Grappling Hook - Added superpower: Throwing distance and reeling speed are doubled.
+* Gunblade - Updated effects for fired arrows. Arrows which cause effects like slow and blind now last longer than one tick.
+* Laser - No longer hurts its user. Can now use fuel.
+* Molotov - Now properly creates fire even when prevent-griefing is true.
+* Tesla Coil - Tesla Coils are now limited in number and duration. Destroyed coils now properly destroy all of their blocks.
+* Vampirism - Player once again transforms into a bat rather than having one ride on their head, and this time it should look like it's flying instead of hanging.
+* Web Wall - Web walls should now properly destroy themselves when they expire. Multiple walls can now be created by players should the cooldown be reduced.
+
+## v4.3.2
+Release date: June 9, 2013
+
+Various bug fixes.
+
+## v4.3.3
+Release date: June 20, 2013
+
+The power options system (pConfig) has been slightly overhauled:
+* The backend system has been parameterized. This translates into a slight performance boost.
+* Option values are mostly stored internally, meaning it doesn't need to constantly get values from a given power's config file (which also means better performance).
+* The frontend is also improved: /powers power [power] -o now shows a list of all options along with their current value. The other information (description, type, and default value) can be viewed with the command `/powers power [power] -o [option]`.
+
+Attempting to view powers that aren't enabled will now temporarily enable them for viewing purposes. Previously, doing this made it impossible for powers to populate their descriptions since this info came from their options, which couldn't load while the power was disabled.
+
+Changes were made to the automatic error notification:
+* When an error occurs while using the custom plugin manager and/or scheduler with error printstacks on, it will identify the class and line number that caused the error. This is to counter generic errors (e.g. Task #180 caused an exception).
+* A given server will now only email a given error once per session. During v4.3.1 I received errors as many as five per second, most of which were duplicates presumably from the same servers, causing unnecessary lag.
+
+## v4.3.4
+Release date: July 4, 2013
+
+Updated to work with Minecraft 1.6.1.
+
+### New features
+* Powers can now be manually updated using the command `/powers power [power] -u`. This command is useful if a power is disabled when it should be enabled (e.g. a player has the power assigned via permission).
+* Powers can now also be "permanently" enabled or disabled using the commands `/powers power [power] -e` and `/powers power [power] -d`. You can use this to keep a power enabled or disabled regardless if anyone is on to use it or not.
+
+### New powers
+* Levitate - Right-clicking while holding Feather makes you begin floating into the air. You will continue floating until the effect is cancelled with another Feather. 10 second cooldown.
+* Soulbind - Right-clicking another entity while holding nothing binds your soul to theirs. While soulbound, any damage or healing done to you is instead transferred to the other entity, and vice versa. Lasts 3 minutes. No cooldown. [SPwr] Duration is extended to 5 minutes. While soulbound you can now pass off the binding to another entity by right-clicking them.
+
+## v4.3.5
+Release date: July 11, 2013
+
+Updated to work with Minecraft 1.6.2.
+
+## v4.3.6
+Release date: July 23, 2013
+
+Various bug fixes.
+
+This would be the last version released until 6 years later.
+
+## v5.0.0
+Release date: July 23, 2019
+
+Entire plugin has been completely rebuilt to be more efficient, more versatile and less prone to errors.
+
+Plugin is compatible with all Minecraft versions between 1.13 - 1.14.3.
+
